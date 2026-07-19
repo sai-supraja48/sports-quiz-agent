@@ -1,6 +1,6 @@
 streamlit
 chromadb
-duckduckgo-search
 sentence-transformers
-openai
+google-generativeai
+ddgs
 python-dotenv
