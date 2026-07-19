@@ -1,0 +1,6 @@
+streamlit
+chromadb
+duckduckgo-search
+sentence-transformers
+openai
+python-dotenv
